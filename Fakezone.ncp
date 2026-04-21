@@ -32,7 +32,7 @@
         <Name>Ordine</Name>
         <Access>Public</Access>
         <Location left="979" top="908" />
-        <Size width="224" height="400" />
+        <Size width="224" height="417" />
         <Collapsed>False</Collapsed>
         <Member type="Field">private Utente utente</Member>
         <Member type="Field">private LocalDate data</Member>
@@ -40,6 +40,7 @@
         <Member type="Field">private int[] quantita</Member>
         <Member type="Field">private double importo</Member>
         <Member type="Field">private char stato</Member>
+        <Member type="Constructor">public Ordine(Utente utente, LocalDate data, doube importo, char stato)</Member>
         <Member type="Method">public Utente getUtente()</Member>
         <Member type="Method">public void setUtente(Utente utente)</Member>
         <Member type="Method">public String getData()</Member>
@@ -59,7 +60,7 @@
         <Name>Utente</Name>
         <Access>Public</Access>
         <Location left="1533" top="459" />
-        <Size width="219" height="366" />
+        <Size width="219" height="383" />
         <Collapsed>False</Collapsed>
         <Member type="Field">private int userID</Member>
         <Member type="Field">private String password</Member>
@@ -71,6 +72,7 @@
         <Member type="Field">private String email</Member>
         <Member type="Field">private String indirizzo</Member>
         <Member type="Field">private String telefono</Member>
+        <Member type="Constructor">public Utente(int userId, String password, String nome, Strng cognome, LocalDate nascita, char sesso, String codiceFiscale, String email, Strng indirizzo, String telefono)</Member>
         <Member type="Method">public String getUserID()</Member>
         <Member type="Method">public void setUserID(String userID)</Member>
         <Member type="Method">public String getPassword()</Member>
@@ -95,13 +97,14 @@
         <Name>Prodotto</Name>
         <Access>Public</Access>
         <Location left="1561" top="927" />
-        <Size width="225" height="298" />
+        <Size width="225" height="315" />
         <Collapsed>False</Collapsed>
         <Member type="Field">private String codice</Member>
         <Member type="Field">private String descrizione</Member>
         <Member type="Field">private String[] immagini</Member>
         <Member type="Field">private double costo</Member>
         <Member type="Field">private Recensione[] recensioni</Member>
+        <Member type="Constructor">public Prodotto(String codice, String descrizione, double costo)</Member>
         <Member type="Method">public String getCodice()</Member>
         <Member type="Method">public void setCodice(String codice)</Member>
         <Member type="Method">public String getDescrizione()</Member>
@@ -115,26 +118,18 @@
     </Entities>
     <Relationships>
       <Relationship type="Dependency" first="0" second="3">
-        <Label>
-        </Label>
         <StartOrientation>Horizontal</StartOrientation>
         <EndOrientation>Horizontal</EndOrientation>
       </Relationship>
       <Relationship type="Dependency" first="0" second="2">
-        <Label>
-        </Label>
         <StartOrientation>Horizontal</StartOrientation>
         <EndOrientation>Horizontal</EndOrientation>
       </Relationship>
       <Relationship type="Dependency" first="0" second="4">
-        <Label>
-        </Label>
         <StartOrientation>Horizontal</StartOrientation>
         <EndOrientation>Horizontal</EndOrientation>
       </Relationship>
       <Relationship type="Dependency" first="0" second="1">
-        <Label>
-        </Label>
         <StartOrientation>Horizontal</StartOrientation>
         <EndOrientation>Horizontal</EndOrientation>
       </Relationship>
