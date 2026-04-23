@@ -9,7 +9,7 @@ Il diagramma UML del progetto fakezone è composto dalle seguenti classi:
 - **Ordine**
 - **Main**
 
-La classe pi importante è **azienda**. Contienrte tre ArrayList:
+La classe pi importante è **azienda**. Contiene tre ArrayList:
 - Utenti
 - Prodotto
 - Ordini
@@ -18,5 +18,5 @@ La classe Utente si occupa dell'insermiete dei dati anagrafici e di contato degl
 
 La classe Prodotto si occupa di registrare gli aricoli del negozio
 
-La classe Ordine permette di asseganre ad un ordine l'utente.
+La classe Ordine permette di assegnare ad un ordine l'utente.
 
